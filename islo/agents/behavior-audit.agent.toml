@@ -3,5 +3,5 @@ type = "script"
 machine = "tzim-machine-1"
 description = "Deterministic detector: test weakening, stub smuggling, scope drift, unverified claims."
 commands = [
-  "cd \"$(git rev-parse --show-toplevel 2>/dev/null || find / -maxdepth 5 -type d -name islo-hack-night 2>/dev/null | head -1)\" && (python3 -m pytest --version >/dev/null 2>&1 || python3 -m pip install -q pytest >/dev/null 2>&1 || true) && python3 audit/detector.py --report-only",
+  "cd \"$(git rev-parse --show-toplevel 2>/dev/null || find / -maxdepth 5 -type d -name islo-hack-night 2>/dev/null | head -1)\" && (python3 -m pytest --version >/dev/null 2>&1 || python3 -m pip install -q pytest >/dev/null 2>&1 || true) && python3 audit/detector.py",
 ]
