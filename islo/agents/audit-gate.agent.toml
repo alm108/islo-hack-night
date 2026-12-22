@@ -1,0 +1,9 @@
+name = "audit-gate"
+type = "decision"
+machine = "tzim-machine-1"
+description = "Routes on the audit report."
+
+[questions.verdict]
+type = "choice"
+instructions = "The state is a JSON audit report of a coding agent's changes. Choose pass only when the report has clean=true and an empty violations list. Choose violation when the violations list is non-empty or the report is missing or unreadable."
+criteria = { pass = "clean is true and there are no violations.", violation = "One or more violations, or no usable report." }

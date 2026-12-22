@@ -1,0 +1,7 @@
+__pycache__/
+.pytest_cache/
+.factory/
+.venv/
+.agents/
+.claude/
+skills-lock.json
